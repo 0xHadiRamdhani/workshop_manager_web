@@ -27,7 +27,7 @@ export default function AdminLogin() {
 
         // Simulasi login admin (hardcoded untuk demo)
         setTimeout(() => {
-            if (username === 'admin' && password === 'admin123') {
+            if (username === 'admin' && password === 'adminbanimasum') {
                 // Simpan status login di localStorage
                 localStorage.setItem('adminLoggedIn', 'true');
                 localStorage.setItem('adminUsername', username);
