@@ -801,8 +801,8 @@ export default function WorkshopManager() {
         <body>
           <div class="receipt-container">
             <div class="header">
-              <h1>BENGKEL MOTOR JAYA</h1>
-              <p>Jl. Raya No. 123, Kota Malang</p>
+              <h1>BENGKEL MOTOR SMK BANI MASUM</h1>
+              <p>Jl. Raya Cimanggu, Kec. Cisalak, Kab. Subang</p>
               <p>Telp: (0341) 123456</p>
               <p style="margin-top: 10px; font-weight: bold;">RECEIPT SERVIS</p>
               <p>No: ${dataToPrint.orderId}</p>
